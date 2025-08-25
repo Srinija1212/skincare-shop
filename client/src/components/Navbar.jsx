@@ -17,6 +17,7 @@ const Navbar = () => {
           </Link>
           <Link to="/orders">Orders</Link>
           <Link to="/login">Login</Link>
+          <Link to="/register">Register</Link>
         </div>
       </nav>
     </header>
